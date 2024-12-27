@@ -137,6 +137,3 @@ Follow one or more of these steps to kickstart your developer profile:
 - **Why**: Let others interact with your code directly.
 - **What to Showcase**: Key libraries, tools, or applications you've built.
 
----
-
-With these steps, you’ll be well on your way to building a developer profile that stands out. Let’s dive deeper into each platform in the next sections!
